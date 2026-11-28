@@ -8,7 +8,7 @@ const charactersPath = path.join(__dirname, '../assets/characters.json');
 const settingsPath = path.join(__dirname, '../assets/settings.json');
 
 async function startNovel(interaction, chapter) {
-    // const chapters = fs.readdirSync(chaptersDirectory);
+    
     const variablesContent = fs.readFileSync(charactersPath, "utf-8");
     const variablesData = JSON.parse(variablesContent);
     const settingsContent = fs.readFileSync(settingsPath, "utf-8");
@@ -64,8 +64,8 @@ async function startNovel(interaction, chapter) {
         }
         await buttonPages(interaction, embeds);
     }
-    // for (const chapter of chapters) {
-    // }
+    
+    
 }
 
 module.exports = { startNovel };
